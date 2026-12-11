@@ -1,0 +1,25 @@
+# Python test and environment files.
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Local credentials and MT5 authorization files.
+/.local/
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.aws/credentials
+.git-credentials
+.netrc
+_netrc
+credentials.json
+secrets.json
+accounts.dat
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
